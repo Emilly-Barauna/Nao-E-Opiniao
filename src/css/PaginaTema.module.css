@@ -1,0 +1,280 @@
+.pagina {
+  min-height: 70vh;
+  padding: 0 7% 64px;
+  background-color: #faf6f0;
+  color: #173f47;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.apresentacao {
+  max-width: 1280px;
+  padding-bottom: 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.75fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.apresentacao h1 {
+  margin: 0 0 20px;
+  color: #173f47;
+  font-size: clamp(52px, 5vw, 76px);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.apresentacao p {
+  max-width: 720px;
+  margin: 0;
+  color: #40585d;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.secao {
+  max-width: 820px;
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid #d8d0c6;
+}
+
+.secao h2 {
+  margin: 0 0 14px;
+  color: #173f47;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+}
+
+.secao p {
+  max-width: 720px;
+  margin: 0;
+  color: #40585d;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.bannerTema {
+  width: 100vw;
+  height: 500px;
+  margin-left: calc(50% - 50vw);
+  overflow: hidden;
+}
+
+.bannerTema img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.listaManifestacoes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.cardManifestacao {
+  overflow: hidden;
+  padding: 0 18px 20px;
+  border: 1px solid #d8d0c6;
+  border-radius: 10px;
+  background-color: #fffaf5;
+}
+
+.cardManifestacao h3 {
+  margin: 0 -18px 16px;
+  padding: 11px 18px;
+  background-color: #e8a33d;
+  color: #173f47;
+  font-size: 23px;
+  line-height: 1.1;
+}
+
+.cardManifestacao:nth-child(2) h3 {
+  background-color: #d75b45;
+  color: #fffaf5;
+}
+
+.cardManifestacao p {
+  margin: 0;
+  color: #40585d;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.dadosCards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.dadosCards .areaGrafico,
+.dadosCards .impacto {
+  display: grid;
+  grid-template-columns: 145px 1fr;
+  align-items: center;
+  gap: 14px;
+  min-height: 120px;
+  margin: 0;
+  padding: 18px 20px;
+  border: none;
+  border-radius: 8px;
+}
+
+.dadosCards .areaGrafico {
+  background-color: #173f47;
+}
+
+.dadosCards .impacto {
+  background-color: #f2dfd7;
+}
+
+.dadosCards .areaGrafico strong,
+.dadosCards .impacto strong {
+  font-size: 34px;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+.dadosCards .areaGrafico strong {
+  color: #fffaf5;
+}
+
+.dadosCards .impacto strong {
+  color: #d75b45;
+}
+
+.dadosCards .areaGrafico p,
+.dadosCards .impacto p {
+  max-width: none;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.dadosCards .areaGrafico p {
+  color: #fffaf5;
+}
+
+.dadosCards .impacto p {
+  color: #173f47;
+}
+
+.fonteDados {
+  margin: 10px 0 0;
+  color: #40585d;
+  font-size: 12px !important;
+  line-height: 1.4 !important;
+}
+
+.fonteDados a {
+  color: #173f47;
+  text-decoration: underline;
+}
+
+.fontes {
+  margin: 0;
+  padding-left: 20px;
+  color: #40585d;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.fontes li::marker,
+.lista li::marker {
+  color: #d75b45;
+}
+
+.lista {
+  max-width: 720px;
+  margin: 0;
+  padding-left: 24px;
+  color: #40585d;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+  .listaManifestacoes,
+  .dadosCards {
+    grid-template-columns: 1fr;
+  }
+
+  .dadosCards .areaGrafico,
+  .dadosCards .impacto {
+    grid-template-columns: 120px 1fr;
+  }
+
+  .cardManifestacao {
+    min-height: auto;
+  }
+}
+.listaHistorias {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.cardHistoria {
+  display: flex;
+  min-height: 250px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid #d8d0c6;
+  border-top: 6px solid #e8a33d;
+  border-radius: 10px;
+  background-color: #fffaf5;
+}
+
+.cardHistoria:nth-child(2) {
+  border-top-color: #d75b45;
+  background-color: #f8e7df;
+}
+
+.fonteHistoria {
+  margin: 0 0 16px !important;
+  color: #d75b45 !important;
+  font-family: Arial, sans-serif;
+  font-size: 12px !important;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  line-height: 1.2 !important;
+  text-transform: uppercase;
+}
+
+.cardHistoria h3 {
+  margin: 0 0 12px;
+  color: #173f47;
+  font-size: 25px;
+  line-height: 1.1;
+}
+
+.cardHistoria > p {
+  margin: 0;
+  color: #40585d;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+}
+
+.cardHistoria a {
+  margin-top: auto;
+  padding-top: 20px;
+  color: #173f47;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 800px) {
+  .listaHistorias {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,22 +1,21 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Header from './components/Header'
-import HeroInicio from './components/HeroInicio'
-import Temas from './components/Temas'
-import DadosDestaque from './components/DadosDestaque'
 import Footer from './components/Footer'
+import Home from './pages/Home'
+import PaginaTema from './pages/PaginaTema'
 
 function App() {
   return (
-    <>
+    <BrowserRouter>
       <Header />
 
-      <main id="inicio">
-        <HeroInicio />
-        <Temas />
-        <DadosDestaque />
-      </main>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/tema/:nomeTema" element={<PaginaTema />} />
+      </Routes>
 
       <Footer />
-    </>
+    </BrowserRouter>
   )
 }
 

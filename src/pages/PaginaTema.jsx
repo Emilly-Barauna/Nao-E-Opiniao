@@ -2,6 +2,7 @@ import { useParams } from 'react-router-dom'
 import Styles from '../css/PaginaTema.module.css'
 import { temas } from '../data/temas'
 import GifRacismo from '../assets/racismo-intro.gif'
+import PaginaRacismo from './PaginaRacismo'
 
 function PaginaTema() {
   const { nomeTema } = useParams()
@@ -18,7 +19,24 @@ function PaginaTema() {
     )
   }
 
+    if (!tema) {
+    return (
+      <main className={Styles.pagina}>
+        <section className={Styles.apresentacao}>
+          <h1>Tema não encontrado</h1>
+          <p>Volte para a página inicial e escolha um dos temas disponíveis.</p>
+        </section>
+      </main>
+    )
+  }
+
+  
+  if (tema.abertura) {
+  return <PaginaRacismo tema={tema} />
+}
+
   return (
+
     <main className={Styles.pagina}>
       <section className={Styles.bannerTema}>
         <img
@@ -95,6 +113,35 @@ function PaginaTema() {
           <p>Orientações em pesquisa.</p>
         )}
       </section>
+      <section className={Styles.secao}>
+  <h2>Histórias que os dados não mostram</h2>
+
+  <p>
+    Por trás dos números, existem experiências reais. Estas histórias
+    ajudam a perceber como o racismo pode atravessar diferentes momentos
+    da vida.
+  </p>
+
+  {tema.historias?.length > 0 ? (
+    <div className={Styles.listaHistorias}>
+      {tema.historias.map((historia) => (
+        <article className={Styles.cardHistoria} key={historia.titulo}>
+          <p className={Styles.fonteHistoria}>{historia.fonte}</p>
+
+          <h3>{historia.titulo}</h3>
+
+          <p>{historia.texto}</p>
+
+          <a href={historia.link} target="_blank" rel="noreferrer">
+            Ler história completa
+          </a>
+        </article>
+      ))}
+    </div>
+  ) : (
+    <p>Histórias em pesquisa.</p>
+  )}
+</section>
 
       <section className={Styles.secao}>
         <h2>Fontes consultadas</h2>

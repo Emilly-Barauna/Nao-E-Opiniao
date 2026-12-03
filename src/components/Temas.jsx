@@ -1,8 +1,11 @@
 import Styles from '../css/Temas.module.css'
+import { Link } from 'react-router-dom'
 import ImagemRacismo from '../assets/tema-racismo.png'
 import ImagemMisoginia from '../assets/tema-misoginia.png'
 import ImagemHomofobia from '../assets/tema-homofobia.png'
 import ImagemTransfobia from '../assets/tema-transfobia.png'
+import fotoSaude from '../assets/historia-saude.png'
+import fotoEducacao from '../assets/historia-educacao.png'
 
 function Temas() {
   return (
@@ -18,7 +21,7 @@ function Temas() {
             Entenda como o racismo se manifesta e quais são seus impactos na
             sociedade brasileira.
           </p>
-          <a href="#racismo">Explorar</a>
+          <Link to="/tema/racismo">Explorar</Link>
           <img
             className={Styles.imagemTema}
             src={ImagemRacismo}
@@ -32,7 +35,7 @@ function Temas() {
             Saiba como a misoginia se expressa e por que ela perpetua a
             desigualdade de gênero.
           </p>
-          <a href="#misoginia">Explorar</a>
+          <Link to="/tema/misoginia">Explorar</Link>
           <img
             className={Styles.imagemTema}
             src={ImagemMisoginia}
@@ -46,7 +49,7 @@ function Temas() {
             Conheça os desafios enfrentados por pessoas LGBTQIA+ e como
             combater a discriminação.
           </p>
-          <a href="#homofobia">Explorar</a>
+          <Link to="/tema/homofobia">Explorar</Link>
           <img
             className={Styles.imagemTema}
             src={ImagemHomofobia}
@@ -60,7 +63,7 @@ function Temas() {
             Entenda o que é a transfobia e como apoiar a dignidade e os
             direitos de pessoas trans e travestis.
           </p>
-          <a href="#transfobia">Explorar</a>
+          <Link to="/tema/transfobia">Explorar</Link>
           <img
             className={Styles.imagemTema}
             src={ImagemTransfobia}

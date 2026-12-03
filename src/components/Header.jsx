@@ -1,27 +1,24 @@
 import Styles from '../css/Header.module.css'
+import { Link } from 'react-router-dom'
 import Logo from '../assets/logo-nao-e-opiniao.png'
 
 function Header() {
   return (
     <header className={Styles.header}>
-      <a className={Styles.logo} href="#inicio">
+      <Link className={Styles.logo} to="/">
         <img
           className={Styles.logoImagem}
           src={Logo}
           alt="Não É Opinião"
         />
-      </a>
+      </Link>
 
       <nav className={Styles.menu} aria-label="Menu principal">
-        <a href="#inicio">Início</a>
+        <Link to="/">Início</Link>
         <a href="#temas">Temas</a>
-        <a href="#dados">Dados</a>
-        <a href="#ajuda">Ajuda</a>
+    
       </nav>
 
-      <a className={Styles.material} href="#dados">
-        Material educativo
-      </a>
     </header>
   )
 }

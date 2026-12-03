@@ -101,3 +101,54 @@
     grid-template-columns: 1fr;
   }
 }
+.dadosCards .areaGrafico,
+.dadosCards .impacto {
+  display: grid;
+  grid-template-columns: 36% 64%;
+  align-items: center;
+  gap: 12px;
+  min-height: 130px;
+  margin: 0;
+  padding: 18px 20px;
+  border: none;
+  border-radius: 8px;
+}
+
+.dadosCards .areaGrafico {
+  background-color: #173f47;
+}
+
+.dadosCards .impacto {
+  background-color: #f2dfd7;
+}
+
+.dadosCards .areaGrafico strong,
+.dadosCards .impacto strong {
+  font-size: 34px !important;
+  line-height: 1 !important;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+.dadosCards .areaGrafico strong {
+  color: #fffaf5;
+}
+
+.dadosCards .impacto strong {
+  color: #d75b45;
+}
+
+.dadosCards .areaGrafico p,
+.dadosCards .impacto p {
+  max-width: none;
+  margin: 0;
+  font-size: 16px !important;
+  line-height: 1.3 !important;
+}
+
+.dadosCards .areaGrafico p {
+  color: #fffaf5;
+}
+
+.dadosCards .impacto p {
+  color: #173f47;
+}

@@ -52,58 +52,7 @@
   font-size: 19px;
   line-height: 1.6;
 }
-.areaGrafico {
-  min-height: 240px;
-  margin-top: 24px;
-  padding: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px dashed #b8aaa0;
-  border-radius: 10px;
-  background-color: #f4ece5;
-}
 
-.areaGrafico p {
-  margin: 0;
-  color: #6d7778;
-  font-size: 16px;
-}
-.fontes {
-  margin: 0;
-  padding-left: 20px;
-  color: #40585d;
-  font-size: 17px;
-  line-height: 1.6;
-}
-
-.fontes li::marker {
-  color: #d75b45;
-}
-.lista {
-  max-width: 720px;
-  margin: 0;
-  padding-left: 24px;
-  color: #40585d;
-  font-size: 19px;
-  line-height: 1.6;
-}
-
-.lista li::marker {
-  color: #d75b45;
-}
-
-.imagemHero img {
-  width: min(100%, 280px);
-  height: auto;
-  display: block;
-}
-
-.imagemHero img {
-  width: min(100%, 330px);
-  height: auto;
-  display: block;
-}
 .bannerTema {
   width: 100vw;
   height: 500px;
@@ -118,12 +67,14 @@
   object-fit: cover;
   object-position: center;
 }
+
 .listaManifestacoes {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   margin-top: 24px;
 }
+
 .cardManifestacao {
   overflow: hidden;
   padding: 0 18px 20px;
@@ -153,79 +104,6 @@
   line-height: 1.5;
 }
 
-@media (max-width: 800px) {
-  .listaManifestacoes {
-    grid-template-columns: 1fr;
-  }
-
-  .cardManifestacao {
-    min-height: auto;
-  }
-}
-.areaGrafico {
-  display: grid;
-  grid-template-columns: minmax(170px, 0.7fr) 1.3fr;
-  align-items: center;
-  gap: 34px;
-  min-height: 210px;
-  padding: 34px 38px;
-  border: none;
-  border-radius: 10px;
-  background-color: #173f47;
-}
-
-.areaGrafico strong {
-  color: #fffaf5;
-  font-size: clamp(58px, 7vw, 104px);
-  line-height: 0.9;
-  letter-spacing: -0.06em;
-}
-
-.areaGrafico p {
-  max-width: 580px;
-  margin: 0;
-  color: #fffaf5;
-  font-size: 21px;
-  line-height: 1.35;
-}
-
-.impacto {
-  margin: 18px 0 0;
-  padding: 24px 28px;
-  border-left: 8px solid #d75b45;
-  border-radius: 0 10px 10px 0;
-  background-color: #f2dfd7;
-  color: #173f47;
-  font-size: 21px;
-  line-height: 1.45;
-}
-
-@media (max-width: 800px) {
-  .areaGrafico {
-  grid-template-columns: 1fr;
-  gap: 18px;
-  min-height: auto;
-  padding: 28px 24px;
-}
-
-  .impacto {
-    padding: 20px;
-    font-size: 18px;
-  }
-}
-.areaGrafico {
-  grid-template-columns: minmax(300px, 0.8fr) 1.2fr;
-  gap: 28px;
-}
-
-.areaGrafico strong {
-  font-size: 64px;
-}
-
-.areaGrafico p {
-  font-size: 20px;
-  line-height: 1.4;
-}
 .dadosCards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -233,67 +111,170 @@
   margin-top: 20px;
 }
 
-.areaGrafico,
-.impacto {
+.dadosCards .areaGrafico,
+.dadosCards .impacto {
   display: grid;
-  grid-template-columns: minmax(130px, 0.7fr) 1.3fr;
+  grid-template-columns: 145px 1fr;
   align-items: center;
-  gap: 18px;
-  min-height: 130px;
+  gap: 14px;
+  min-height: 120px;
   margin: 0;
   padding: 18px 20px;
   border: none;
   border-radius: 8px;
 }
 
-.areaGrafico {
+.dadosCards .areaGrafico {
   background-color: #173f47;
 }
 
-.areaGrafico strong,
-.impacto strong {
-  font-size: clamp(42px, 4vw, 64px);
-  line-height: 0.9;
-  letter-spacing: -0.05em;
+.dadosCards .impacto {
+  background-color: #f2dfd7;
+}
+
+.dadosCards .areaGrafico strong,
+.dadosCards .impacto strong {
+  font-size: 34px;
+  line-height: 1;
+  letter-spacing: -0.03em;
   white-space: nowrap;
 }
 
-.areaGrafico strong {
+.dadosCards .areaGrafico strong {
   color: #fffaf5;
 }
 
-.areaGrafico p,
-.impacto p {
-  max-width: none;
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.3;
-}
-
-.areaGrafico p {
-  color: #fffaf5;
-}
-
-.impacto {
-  background-color: #f2dfd7;
-  border-left: none;
-}
-
-.impacto strong {
+.dadosCards .impacto strong {
   color: #d75b45;
 }
 
-.impacto p {
+.dadosCards .areaGrafico p,
+.dadosCards .impacto p {
+  max-width: none;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.dadosCards .areaGrafico p {
+  color: #fffaf5;
+}
+
+.dadosCards .impacto p {
   color: #173f47;
 }
 
+.fonteDados {
+  margin: 10px 0 0;
+  color: #40585d;
+  font-size: 12px !important;
+  line-height: 1.4 !important;
+}
+
+.fonteDados a {
+  color: #173f47;
+  text-decoration: underline;
+}
+
+.fontes {
+  margin: 0;
+  padding-left: 20px;
+  color: #40585d;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.fontes li::marker,
+.lista li::marker {
+  color: #d75b45;
+}
+
+.lista {
+  max-width: 720px;
+  margin: 0;
+  padding-left: 24px;
+  color: #40585d;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
 @media (max-width: 800px) {
+  .listaManifestacoes,
   .dadosCards {
     grid-template-columns: 1fr;
   }
 
-  .areaGrafico,
-  .impacto {
-    grid-template-columns: 130px 1fr;
+  .dadosCards .areaGrafico,
+  .dadosCards .impacto {
+    grid-template-columns: 120px 1fr;
+  }
+
+  .cardManifestacao {
+    min-height: auto;
+  }
+}
+.listaHistorias {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.cardHistoria {
+  display: flex;
+  min-height: 250px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid #d8d0c6;
+  border-top: 6px solid #e8a33d;
+  border-radius: 10px;
+  background-color: #fffaf5;
+}
+
+.cardHistoria:nth-child(2) {
+  border-top-color: #d75b45;
+  background-color: #f8e7df;
+}
+
+.fonteHistoria {
+  margin: 0 0 16px !important;
+  color: #d75b45 !important;
+  font-family: Arial, sans-serif;
+  font-size: 12px !important;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  line-height: 1.2 !important;
+  text-transform: uppercase;
+}
+
+.cardHistoria h3 {
+  margin: 0 0 12px;
+  color: #173f47;
+  font-size: 25px;
+  line-height: 1.1;
+}
+
+.cardHistoria > p {
+  margin: 0;
+  color: #40585d;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+}
+
+.cardHistoria a {
+  margin-top: auto;
+  padding-top: 20px;
+  color: #173f47;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 800px) {
+  .listaHistorias {
+    grid-template-columns: 1fr;
   }
 }
